@@ -9,8 +9,12 @@ We must use Git and GitHub in a way that ensures we:
 
 For these reasons, it is imperative that you set up familiarize yourself with Git.
 
+# Set up
+
 First, you will need to [set up Git](https://help.github.com/articles/set-up-git/). If you will be using the Windows Subsystem for Linux, you should stick to using Git through Linux, instead of through Windows.
 Consider appropriately setting up [HTTPS credential storing](https://help.github.com/articles/caching-your-github-password-in-git/) or [SSH keys](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) to speed up your workflow.
+
+# Learn
 
 Then, you can spend a bit of your time learning what Git is and how to use it.
 1. If you have _none to minimal experience_ with version control software or Git watch this [wonderfully short video introduction](https://www.youtube.com/watch?v=8oRjP8yj2Wo&list=PLg7s6cbtAD165JTRsXh8ofwRw0PqUnkVH).
@@ -18,6 +22,8 @@ Then, you can spend a bit of your time learning what Git is and how to use it.
 3. Skim and **bookmark** the [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
  and the [Pro Git Book](https://git-scm.com/book/), specifically chapters 1, 2, and 3.
 4. You can optionally follow through the [Learn Git Branching](https://learngitbranching.js.org/) interactive guide.
+
+## Tips
 
 There are numerous Git GUI clients that can aid you in development.
 Your best picks are [GitHub for Desktop](https://desktop.github.com/) and [GitKraken](https://www.gitkraken.com/). If you are using GitKraken, consider enabling the [GitHub Student Developer Pack](https://education.github.com/pack) to get a free Pro account.
