@@ -18,7 +18,7 @@ Consider appropriately setting up [HTTPS credential storing](https://help.github
 
 Then, you can spend a bit of your time learning what Git is and how to use it.
 1. If you have _none to minimal experience_ with version control software or Git watch this [wonderfully short video introduction](https://www.youtube.com/watch?v=8oRjP8yj2Wo&list=PLg7s6cbtAD165JTRsXh8ofwRw0PqUnkVH).
-2. Regardless of experience, read through the [Git Reference](http://git.github.io/git-reference/), a short and sweet introduction/refresher to the most useful git commands. **Bookmark** this for future reference.
+2. Regardless of experience, read through and **bookmark** the [Git Reference](http://git.github.io/git-reference/), a short and sweet guide to learning and remembering the most important and commonly used Git commands.
 3. Skim and **bookmark** the [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
  and the [Pro Git Book](https://git-scm.com/book/), specifically chapters 1, 2, and 3.
 4. You can optionally follow through the [Learn Git Branching](https://learngitbranching.js.org/) interactive guide.
