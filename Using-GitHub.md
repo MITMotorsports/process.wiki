@@ -1,5 +1,5 @@
-Learning how to interface with Git and track your changes is as important as sharing them!
-GitHub's platform lets us set milestones, track issues, create patches, and review code changes. Integrating all of these tools in our workflow will help us be on time and be correct.
+Learning how to interface with Git and track your changes is as important as sharing them!    
+GitHub's platform lets us set milestones, track issues, create patches, and review code changes. Integrating all of these tools in our workflow will help us be correct and be on time.
 
 # License
 
