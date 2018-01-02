@@ -21,7 +21,8 @@ Then, you can spend a bit of your time learning what Git is and how to use it.
 2. Regardless of experience, read through and **bookmark** the [Git Reference](http://git.github.io/git-reference/), a short and sweet guide to learning and remembering the most important and commonly used Git commands.
 3. Skim and **bookmark** the [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
  and the [Pro Git Book](https://git-scm.com/book/), specifically chapters 1, 2, and 3.
-4. You can optionally follow through the [Learn Git Branching](https://learngitbranching.js.org/) interactive guide.
+4. Learn how to resolve [merge conflicts](https://help.github.com/articles/addressing-merge-conflicts/).
+5. You can optionally follow through the [Learn Git Branching](https://learngitbranching.js.org/) interactive guide.
 
 ## Tips
 
