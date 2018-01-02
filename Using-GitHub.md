@@ -19,7 +19,7 @@ We will be using proper branching and pull requests in order to:
 - Logically group feature developments
 - Conduct code reviews and host discussions
 
-Pull requests are petitions to merge changes made in one branch to another—usually from a developing branch into master.
-**All commits** made in the developing branch, until the PR is approved are incorporated.    
+Pull requests are _petitions_ to merge changes made in a `compare` branch into a `base` branch—usually from a developing branch into master.
+**All commits** made in the developing branch before the pull request's approval are incorporated.    
 Pull requests provide a platform for discussing changes—which will let us conduct [code reviews](https://help.github.com/articles/about-pull-request-reviews/).
 Please familiarize yourselves with the pull request flow and requesting reviews.
