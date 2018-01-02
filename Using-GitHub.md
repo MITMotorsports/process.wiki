@@ -15,6 +15,11 @@ An integral part of the [GitHub flow](https://youtu.be/PBI2Rz-ZOxU) is branching
 To learn more about the purpose of pull requests on GitHub watch [this short video](https://youtu.be/d5wpJ5VimSU?t=46s).
 
 We will be using proper branching and pull requests in order to:
-- Keep the `master` branch in a **stable state**—_ready for us to use on the car_
+- Keep the `master` branch in a **stable state**
 - Logically group feature developments
 - Conduct code reviews and host discussions
+
+Pull requests are petitions to merge changes made in one branch to another—usually from a developing branch into master.
+**All commits** made in the developing branch, until the PR is approved are incorporated.    
+Pull requests provide a platform for discussing changes—which will let us conduct [code reviews](https://help.github.com/articles/about-pull-request-reviews/).
+Please familiarize yourselves with the pull request flow and requesting reviews.
