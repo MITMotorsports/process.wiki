@@ -7,7 +7,7 @@ We must use Git and GitHub in a way that ensures we:
 - Collaborate on code effectively
 - Know what needs to be implemented and by when
 
-For these reasons, it is imperative that you set up familiarize yourself with Git.
+For these reasons, it is imperative that you set up and familiarize yourself with Git.
 
 # Set up
 
