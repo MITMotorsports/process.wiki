@@ -23,3 +23,6 @@ Pull requests are _petitions_ to merge changes made in a `compare` branch into a
 **All commits** made in the developing branch before the pull request's approval are incorporated.    
 Pull requests provide a platform for discussing changes—which will let us conduct [code reviews](https://help.github.com/articles/about-pull-request-reviews/).
 Please familiarize yourselves with the pull request flow and requesting reviews.
+
+**Projects that enforce a stable `master` branch should only allow squash merging.**
+This allows people to have non stable commits in working branches (AKA work however they prefer) as long as the final commit is stable.
