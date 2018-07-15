@@ -2,7 +2,7 @@ All source code written for MIT Motorsports will be tracked through Git and host
 
 We must use Git and GitHub in a way that ensures we:
 - Keep the full history of all changes to source code
-- Maintain checkpoints describing the state of all code running on the car
+- Maintain checkpoints describing the state of all code running on and off the car
   - Know in which of those states the car functions properly
 - Collaborate on code effectively
 - Know what needs to be implemented and by when
