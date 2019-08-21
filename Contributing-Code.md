@@ -19,4 +19,4 @@ At the same time, it should clearly explain further restrictions imposed via Git
 It should exist in the project's root directory.
 When placed properly, there will be links to it in issue and pull request creation pages.
 
-An example `CONTRIBUTING` file is found in the [MY18 repository](/MITMotorsports/MY18/CONTRIBUTING.md).
+An example `CONTRIBUTING` file is found in the [MY18 repository](/MITMotorsports/MY18/blob/roman/CONTRIBUTING.md).
